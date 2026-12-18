@@ -1,23 +1,16 @@
-### Hi, I'm YanZ 👋
+# Guoyan Wang | 王国彦
 
-M.S. student in Biomedical Engineering at ShanghaiTech University, with a B.S. in Pure Mathematics.
+M.S. student in Biomedical Engineering at ShanghaiTech University. B.S. in Basic Science (Mathematics), Inner Mongolia University.
 
-I'm interested in **LLM safety, red-teaming and evaluation**, and in building the agents and tooling that make those evaluations reproducible.
+I build AI applications and reproducible evaluations, with a background in numerical methods, medical imaging, and wireless power systems.
 
-**Interests**
-- Red-teaming and safety evaluation of LLMs and LLM agents
-- Privacy risks in machine learning systems
-- Evaluation methodology: fixed protocols, held-out test sets, honest baselines
+## Selected work
 
-**Background**
-- Numerical PDEs: high-order compact schemes for fractional Ginzburg–Landau equations
-- Hardware: wireless power transfer for optogenetic devices
-- Medical imaging and biosignal analysis
+- [AI Meeting Assistant](https://github.com/YanK1n9/meeting-assistant) — browser-based transcription, structured minutes, action items, and JSON validation. Built with Next.js, TypeScript, Supabase, Qwen ASR, and DeepSeek.
+- [DermaMNIST Classification](https://github.com/YanK1n9/Dermamnist-Skin-Disease-Classification) — ResNet18 and ViT-Tiny experiments on seven skin-lesion classes, with per-class and aggregate evaluation.
+- [Optical CT Image Quality](https://github.com/YanK1n9/CT-Image-Quality-Assessment-SNR-CNR) — team course project. My contributions were ROI-based SNR/CNR data analysis and report writing.
+- [Fractional Ginzburg–Landau Solver](https://github.com/YanK1n9/fourth-order-compact-scheme-for-fractional-Ginzburg-Landau) — fourth-order compact finite differences with BDF2-θ time discretization and ADI, with numerical convergence tests.
 
-**Selected projects**
-- [meeting-assistant](https://github.com/YanK1n9/meeting-assistant): LLM meeting assistant (Next.js, speech-to-text, JSON minutes) with a prompt-injection evaluation: 7 attacks × 4 prompt defenses × 2 models, 640 runs. On qwen-plus, three attacks succeed under every prompt defense.
-- [fourth-order-compact-scheme](https://github.com/YanK1n9/fourth-order-compact-scheme-for-fractional-Ginzburg-Landau): compact finite-difference + BDF2-θ ADI solver for the 2-D fractional Ginzburg–Landau equation, with a manufactured-solution convergence study.
-- [CT-Image-Quality-Assessment](https://github.com/YanK1n9/CT-Image-Quality-Assessment-SNR-CNR): optical-CT pipeline from raw projections to fan-beam FBP reconstruction and ROI-based SNR/CNR.
-- [Dermamnist-Skin-Disease-Classification](https://github.com/YanK1n9/Dermamnist-Skin-Disease-Classification): ViT-Tiny vs ResNet18 on 7-class skin lesions under one training recipe, reporting macro-F1 and balanced accuracy alongside accuracy.
+## Publication
 
-**Tools**: Python · PyTorch · NumPy/SciPy · Next.js · MATLAB
+- Guoyan Wang, Hans Park, and Sung Il Park. [A Novel Strategy for Low Profile High-Impedance Ground Planes](https://doi.org/10.2528/PIERM25032904). *Progress In Electromagnetics Research M*, 134, 31–39, 2025.
