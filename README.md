@@ -13,6 +13,8 @@ I build AI applications and reproducible evaluations, with a background in numer
 
 ## Product & Business Analysis
 
+- [Model Evaluation Module — PRD (Chinese)](docs/model-evaluation-module-PRD.pdf) — MVP spec for a shared LLM-safety evaluation module: versioned test sets with held-out splits, eval jobs against a baseline, recall and false-positive rate side by side, badcase lists, regression sets, and release gating.
+
 - [Rokid AR Glasses — FDE / Solutions Case Study](https://github.com/YanK1n9/innovation-management-cases/blob/main/rokid.md) — a proposed enterprise pilot that turns an industrial inspection workflow into testable requirements and acceptance criteria, covering operator outcomes, deployment and support costs, and the decision to scale.
 - [Duolingo — Product Growth Case Study](https://github.com/YanK1n9/innovation-management-cases/blob/main/duolingo.md) — segments learning, certification, and classroom needs, then proposes a test that measures both retention and learning outcomes.
 
