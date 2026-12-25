@@ -6,7 +6,7 @@ I build AI applications and reproducible evaluations, with a background in numer
 
 ## Selected work
 
-- [AI Meeting Assistant](https://github.com/YanK1n9/meeting-assistant) — browser-based transcription, structured minutes, action items, and JSON validation. Built with Next.js, TypeScript, Supabase, Qwen ASR, and DeepSeek.
+- [AI Meeting Assistant](https://github.com/YanK1n9/meeting-assistant) — browser-based transcription, structured minutes, action items, and JSON validation. Built with Next.js, TypeScript, SQLite, Qwen ASR, and DeepSeek.
 - [DermaMNIST Classification](https://github.com/YanK1n9/Dermamnist-Skin-Disease-Classification) — ResNet18 and ViT-Tiny experiments on seven skin-lesion classes, with per-class and aggregate evaluation.
 - [Optical CT Image Quality](https://github.com/YanK1n9/CT-Image-Quality-Assessment-SNR-CNR) — team course project. My contributions were ROI-based SNR/CNR data analysis and report writing.
 - [Fractional Ginzburg–Landau Solver](https://github.com/YanK1n9/fourth-order-compact-scheme-for-fractional-Ginzburg-Landau) — fourth-order compact finite differences with BDF2-θ time discretization and ADI, with numerical convergence tests.
